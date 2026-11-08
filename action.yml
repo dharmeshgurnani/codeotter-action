@@ -1,5 +1,5 @@
 name: CodeOtter Review
-description: AI pull request review from your own CodeOtter server. Scores, findings and walkthroughs; your code stays on your infrastructure.
+description: Self-hosted AI pull request review. Scores, findings and walkthroughs from your own CodeOtter server.
 author: CodeOtter
 branding:
   icon: eye
