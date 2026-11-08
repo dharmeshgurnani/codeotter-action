@@ -1,0 +1,23 @@
+name: CodeOtter Review
+description: AI pull request review from your own CodeOtter server. Scores, findings and walkthroughs; your code stays on your infrastructure.
+author: CodeOtter
+branding:
+  icon: eye
+  color: orange
+inputs:
+  secret:
+    description: Action secret from CodeOtter (Settings / Git providers / GitHub). Store it as the repository secret CODEOTTER_SECRET.
+    required: true
+  url:
+    description: CodeOtter server URL. Defaults to `url` in codeotter.yml on the default branch.
+    required: false
+  token:
+    description: Token used to read codeotter.yml.
+    required: false
+    default: ${{ github.token }}
+outputs:
+  status:
+    description: queued or skipped
+runs:
+  using: node24
+  main: index.mjs
