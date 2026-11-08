@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/codeotter-icon.png" alt="CodeOtter" width="140"></p>
+
 # CodeOtter Review
 
 AI pull request review from **your own** [CodeOtter](https://codeotter.io) server. Scores, findings, walkthroughs and comment commands. The code stays on your infrastructure: this action only tells your server that a pull request changed.
