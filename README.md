@@ -10,9 +10,9 @@ CodeOtter has two GitHub Actions. A repository needs at most one:
 
 | Your situation | Use |
 | --- | --- |
-| You run a CodeOtter server that GitHub does not send webhooks to | **This action** |
+| You run a CodeOtter server without a GitHub webhook, reachable from the runner, and want reviews to start at once | **This action** |
 | You have a model key (or Ollama) and no CodeOtter server | The standalone action, [`dharmeshgurnani/CodeOtter`](https://github.com/dharmeshgurnani/CodeOtter#-github-action) |
-| You run a CodeOtter server connected with a GitHub App webhook | Neither: the server already reviews each pull request |
+| You run a CodeOtter server with a GitHub App webhook, or its 2-minute poll is soon enough | Neither: the server already reviews each pull request |
 
 Full comparison: [docs.codeotter.io/docs/github-action](https://docs.codeotter.io/docs/github-action).
 
