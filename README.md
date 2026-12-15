@@ -4,6 +4,18 @@
 
 AI pull request review from **your own** [CodeOtter](https://codeotter.io) server. Scores, findings, walkthroughs and comment commands. The code stays on your infrastructure: this action only tells your server that a pull request changed.
 
+## Is this the right action?
+
+CodeOtter has two GitHub Actions. A repository needs at most one:
+
+| Your situation | Use |
+| --- | --- |
+| You run a CodeOtter server that GitHub does not send webhooks to | **This action** |
+| You have a model key (or Ollama) and no CodeOtter server | The standalone action, [`dharmeshgurnani/CodeOtter`](https://github.com/dharmeshgurnani/CodeOtter#-github-action) |
+| You run a CodeOtter server connected with a GitHub App webhook | Neither: the server already reviews each pull request |
+
+Full comparison: [docs.codeotter.io/docs/github-action](https://docs.codeotter.io/docs/github-action).
+
 ## Setup
 
 1. In CodeOtter, open **Settings → Git providers → GitHub** and copy the **Action secret**.
